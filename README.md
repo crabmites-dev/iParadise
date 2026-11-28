@@ -1,2 +1,2 @@
-﻿# iParadise01
+﻿# iParadise
 Site de vente de produit Apple au Sénégal.
